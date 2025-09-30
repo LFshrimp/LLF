@@ -1,0 +1,21 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/diamond_sword"
+    },
+    "overrides":[
+        
+        {
+            "predicate":{
+                "custom_model_data":1
+            },
+            "model":"example:item/wind_sword_c"
+        },
+        {
+            "predicate":{
+                "custom_model_data":2
+            },
+            "model":"example:item/wind_sword_c"
+        }
+    ]
+}

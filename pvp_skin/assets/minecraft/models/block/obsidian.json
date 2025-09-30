@@ -1,0 +1,16 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "block/obsidian"
+  },
+  
+    "overrides":[
+        
+        {
+            "predicate":{
+                "custom_model_data":1
+            },
+            "model":"example:block/glowing_obsidian"
+        }
+    ]
+}

@@ -1,0 +1,39 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/stick"
+    },
+    "overrides":[
+        
+        {
+            "predicate":{
+                "custom_model_data":1
+            },
+            "model":"example:item/deluyi_a"
+        },
+        {
+            "predicate":{
+                "custom_model_data":2
+            },
+            "model":"example:item/deluyi_a"
+        },
+        {
+            "predicate":{
+                "custom_model_data":3
+            },
+            "model":"example:item/deluyi_b"
+        },
+        {
+            "predicate":{
+                "custom_model_data":4
+            },
+            "model":"example:item/deluyi_b"
+        },
+        {
+            "predicate":{
+                "custom_model_data":10000
+            },
+            "model":"example:item/fire_0"
+        }
+    ]
+}

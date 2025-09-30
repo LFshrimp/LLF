@@ -1,0 +1,21 @@
+{
+    "parent": "item/handheld",
+    "textures": {
+        "layer0": "item/wooden_hoe"
+    },
+    "overrides":[
+        
+        {
+            "predicate":{
+                "custom_model_data":1
+            },
+            "model":"example:item/withers_a"
+        },
+        {
+            "predicate":{
+                "custom_model_data":2
+            },
+            "model":"example:item/withers_a"
+        }
+    ]
+}
